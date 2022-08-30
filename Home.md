@@ -4,8 +4,7 @@ Here we have written down everything you need to both understand the codebase of
 
 # Table of Contents
 
-- [About the project]([Home · pessini/moby-bikes Wiki (github.com)](https://github.com/pessini/moby-bikes/wiki))
+- [About the project](https://github.com/pessini/moby-bikes/wiki)
   - Read this page to learn more about this project.
-- [Tech Stack]([Home · pessini/moby-bikes Wiki (github.com)](https://github.com/pessini/moby-bikes/wiki/Machine-Learning)
+- [Tech Stack](https://github.com/pessini/moby-bikes/wiki/Machine-Learning)
   - Read this page to learn more about the technologies powering the project.
-- 
